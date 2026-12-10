@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SubTrack – Subscription Manager</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --accent: #2563eb;
+      --border: #e2e8f0;
+      --code-bg: #f1f5f9;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --text-main: #f1f5f9;
+        --text-muted: #94a3b8;
+        --accent: #60a5fa;
+        --border: #1e293b;
+        --code-bg: #1e293b;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.65;
+      padding: 24px 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 36px 28px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+
+    .top-nav {
+      margin-bottom: 18px;
+    }
+
+    .back-link {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      line-height: 1.3;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+    }
+
+    .last-updated {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    section {
+      margin-bottom: 26px;
+    }
+
+    section:last-of-type {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: var(--text-main);
+    }
+
+    p {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+    }
+
+    ul {
+      padding-left: 20px;
+      color: var(--text-muted);
+      font-size: 0.98rem;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86em;
+      background-color: var(--code-bg);
+      color: var(--text-main);
+      padding: 2px 6px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 12px 10px;
+      }
+      .container {
+        padding: 24px 18px;
+      }
+      h1 {
+        font-size: 1.45rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <nav class="top-nav">
+      <a href="index.html" class="back-link">&larr; Back to Home</a>
+    </nav>
+
+    <header>
+      <h1>Privacy Policy — SubTrack – Subscription Manager</h1>
+      <p class="last-updated"><strong>Last updated:</strong> December 10, 2026</p>
+    </header>
+
+    <section>
+      <h2>1. Overview</h2>
+      <p>
+        SubTrack – Subscription Manager ("SubTrack") is a free, offline-first Android utility built to help you track recurring subscriptions, calculate projected spending, and schedule local renewal reminders on your device.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Information We Do Not Collect</h2>
+      <ul>
+        <li><strong>No Accounts or Registration:</strong> SubTrack does not require or support user accounts, login, or cloud profiles.</li>
+        <li><strong>No Backend Servers:</strong> SubTrack does not operate remote servers or upload your subscription records.</li>
+        <li><strong>No Analytics or Advertising SDKs:</strong> SubTrack does not include Firebase Analytics, Crashlytics, AdMob, or third-party tracking SDKs.</li>
+        <li><strong>No Sensitive Device Permissions:</strong> SubTrack does not request access to your contacts, SMS, call logs, location, camera, microphone, or broad external storage.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Data Stored Locally on Your Device</h2>
+      <p>
+        All subscription details you enter (service names, amounts, currencies, billing cycles, dates, categories, notes, and reminder preferences) are stored exclusively on your device inside a local ObjectBox database and Android local preferences (<code>SharedPreferences</code>).
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Local Notifications</h2>
+      <p>
+        SubTrack uses <code>POST_NOTIFICATIONS</code> (Android 13+) and <code>RECEIVE_BOOT_COMPLETED</code> solely to schedule and recover local renewal reminders on your device. No Firebase Cloud Messaging (FCM) or remote push service is used.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. CSV Export</h2>
+      <p>
+        When you export your subscriptions to CSV, SubTrack uses Android's Storage Access Framework (<code>ACTION_CREATE_DOCUMENT</code>) or Android's share sheet (<code>FileProvider</code>) so you choose where to save or share the file. No broad storage permission is requested.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Data Deletion</h2>
+      <p>
+        You can delete any individual subscription, clear all app data via <strong>Settings &gt; Reset Application Data</strong>, or uninstall SubTrack to remove all locally stored data.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 SubTrack – Subscription Manager
+    </footer>
+  </main>
+</body>
+</html>
